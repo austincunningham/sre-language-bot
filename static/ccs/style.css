@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+.chat-container::-webkit-scrollbar {
+    width: 8px;
+}
+
+.chat-container::-webkit-scrollbar-track {
+    background: #1f2937;
+}
+
+.chat-container::-webkit-scrollbar-thumb {
+    background-color: #4b5563;
+    border-radius: 4px;
+}
+
+.ui.action.fluid.input.inverted {
+    margin-left: auto;
+    margin-right: auto;
+    width: 80% !important;
+    border-radius: 12px !important;
+    overflow: hidden;
+}
+
+.ui.action.fluid.input.inverted input {
+    border-radius: 12px 0 0 12px !important;
+    padding: 1rem 1.5rem !important;
+}
+
+.ui.segment.inverted.chat-container {
+    margin-left: auto;
+    margin-right: auto;
+    width: 83% !important;
+    border-radius: 12px !important;
+    overflow: hidden;
+}
+
+.ui.message.segment.user-message.right.aligned {
+    border-radius: 12px;
+    color: black !important;
+    margin-left: auto !important;
+    margin-right: 0 !important;
+}
+
+.ui.message.segment.model-message.left.aligned {
+    border-radius: 12px;
+}

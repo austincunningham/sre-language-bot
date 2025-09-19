@@ -1,8 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SRE Language Bot</title>
+    <!-- Semantic UI CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/semantic-ui/2.5.0/semantic.min.css">
+    <!-- Highlight.js CSS theme -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <!-- Link to custom CSS file -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='ccs/style.css') }}">
 </head>
-<body>
-    <h1>Chat bot goes here</h1>
+<body class="ui inverted segment body-container">
+    <div class="ui container">
+        <h1 class="ui header inverted green center aligned">
+            SRE Language Bot
+            <div class="sub header">Ask questions about software engineering, system design, or site reliability.</div>
+        </h1>
+
+        <div id="messages" class="ui segment inverted chat-container">
+            <div class="ui center aligned basic inverted segment">
+                <div class="sub header">Start the conversation! What would you like to know?</div>
+            </div>
+        </div>
+
+        <div class="ui action fluid input inverted">
+            <input type="text" id="user-input" placeholder="Ask a question..." autocomplete="off">
+            <button class="ui button inverted green" id="send-btn">
+                <i class="paper plane outline icon"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- jQuery, Semantic UI, Marked.js, and Highlight.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/semantic-ui/2.5.0/semantic.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/4.2.12/marked.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <!-- Link to external JavaScript file -->
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
 </body>
 </html>

@@ -48,3 +48,16 @@ body {
 .ui.message.segment.model-message.left.aligned {
     border-radius: 12px;
 }
+
+/* Loading Message */
+.ui.message.segment.loading-message {
+    background: rgba(71, 85, 105, 0.5) !important;
+    color: #94a3b8 !important;
+    border-radius: 12px !important;
+    border: none !important;
+    padding: 1rem 1.5rem !important;
+    margin: 1rem 0 !important;
+    max-width: 80% !important;
+    margin-right: auto !important;
+    margin-left: 0 !important;
+}

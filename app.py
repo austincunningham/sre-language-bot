@@ -59,4 +59,4 @@ def chat():
 if __name__ == '__main__':
     # Flask will run on localhost:5000 by default.
     # The debug=True flag automatically reloads the server on code changes.
-    app.run(debug=True)
+    app.run(debug=False)

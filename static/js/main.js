@@ -46,8 +46,8 @@ document.addEventListener('DOMContentLoaded', (event) => {
 
         // Add a loading indicator using Semantic UI loader
         const loadingIndicator = document.createElement('div');
-        loadingIndicator.classList.add('ui', 'message','inverted', 'segment');
-        loadingIndicator.innerHTML = `<div class="ui active centered inline loader"></div> <span style="color: #94a3b8; margin-left: 1rem;">Thinking...</span>`
+        loadingIndicator.classList.add('ui', 'message', 'segment', 'loading-message');
+        loadingIndicator.innerHTML = `<div class="ui active inline loader"></div> <span style="color: #94a3b8; margin-left: 1rem;">Thinking...</span>`
         chatBox.appendChild(loadingIndicator);
         chatBox.scrollTop = chatBox.scrollHeight;
 
